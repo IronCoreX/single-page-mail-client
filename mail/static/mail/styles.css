@@ -1,0 +1,28 @@
+/* Styling for each email row in the mailbox */
+.list-group-item {
+    cursor: pointer;
+    border: 1px solid #dee2e6;
+    margin-bottom: 5px;
+    transition: background-color 0.2s; /* Smooth color change */
+}
+
+/* Make the email pop a little when you hover over it */
+div.list-group-item:hover {
+    border-color: #007bff;
+    background-color: #f1f3f5 !important;
+}
+
+/* Styling for the detailed email view */
+.email-detail-view {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Ensure the email body preserves line breaks from the textarea */
+#email-body-content {
+    white-space: pre-wrap; 
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
